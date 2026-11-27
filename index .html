@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Safiya Garment - Men's fashion, shirts, T-shirts, jeans and pants. WhatsApp पर ऑर्डर करें।">
+<title>Safiya Garment | Men's Fashion</title>
+<style>
+:root{--gold:#d9b765;--gold2:#f2d993;--bg:#0b0b0c;--panel:#171719;--muted:#b9b6ad;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,"Noto Sans Devanagari",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#09090af2;border-bottom:1px solid #4b3b1e}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}.brand{font-weight:900;letter-spacing:1.5px;color:var(--gold);font-size:21px}.nav a{font-size:14px;color:#eee;margin-left:14px}
+.hero{padding:68px 0 60px;text-align:center;background:radial-gradient(ellipse at top,#3a2c16 0%,#17130d 38%,#0b0b0c 76%)}
+.kicker{color:var(--gold2);letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.1;margin:14px 0;color:var(--gold2)}.hero p{color:#e5dfd2;max-width:600px;margin:12px auto 24px}
+.btn{display:inline-block;border:0;border-radius:30px;padding:12px 21px;font-weight:bold;cursor:pointer;background:var(--gold);color:#17120a;margin:5px}.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
+section{padding:42px 0}.section-title{text-align:center;margin:0 0 8px;color:var(--gold2);font-size:30px}.sub{text-align:center;color:var(--muted);margin:0 0 26px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.feature{background:var(--panel);border:1px solid #3b3324;border-radius:14px;padding:18px;text-align:center}.feature b{color:var(--gold2)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{background:var(--panel);border:1px solid #383024;border-radius:15px;overflow:hidden}.visual{height:155px;display:grid;place-items:center;background:linear-gradient(145deg,#312817,#171717);font-size:48px}.product-body{padding:14px}.product h3{font-size:17px;margin:0 0 5px}.price{color:var(--gold2);font-size:14px;margin:0 0 12px}.product .btn{width:100%;margin:0;padding:10px;font-size:13px}
+.about{background:#121214;border-top:1px solid #332a1b;border-bottom:1px solid #332a1b}.aboutbox{max-width:720px;margin:auto;text-align:center}.address{color:#e9e2d4}
+footer{text-align:center;padding:28px 0;color:var(--muted);font-size:13px}
+.cartbar{position:fixed;bottom:14px;right:14px;z-index:20;box-shadow:0 4px 20px #0009}
+@media(max-width:750px){.products{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.nav a{margin-left:8px;font-size:12px}.hero{padding:52px 0}.visual{height:125px}}
+@media(max-width:390px){.brand{font-size:17px}.nav a{font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">SAFIYA GARMENT</div>
+  <nav><a href="#collection">कलेक्शन</a><a href="#about">पता</a></nav>
+</div></header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">MEN'S FASHION STORE</div>
+    <h1>अपना स्टाइल,<br>अपनी पहचान</h1>
+    <p>शर्ट, टी-शर्ट, जींस और पैंट के लिए Safiya Garment पर आपका स्वागत है। पसंद का कपड़ा चुनें और WhatsApp पर ऑर्डर पूछें।</p>
+    <a class="btn" href="#collection">कलेक्शन देखें</a>
+    <a class="btn secondary" href="https://wa.me/917859010700?text=Namaste%20Safiya%20Garment%2C%20mujhe%20kapde%20dekhne%20hain." target="_blank" rel="noopener">WhatsApp करें</a>
+  </div>
+</section>
+<section class="wrap">
+  <div class="features">
+    <div class="feature">✦<br><b>Men's Wear</b><br><small>लड़कों और पुरुषों के कपड़े</small></div>
+    <div class="feature">✦<br><b>WhatsApp ऑर्डर</b><br><small>सीधे दुकान से बात करें</small></div>
+    <div class="feature">✦<br><b>दुकान से संपर्क</b><br><small>पता और जानकारी नीचे</small></div>
+  </div>
+</section>
+<section class="wrap" id="collection">
+  <h2 class="section-title">हमारा कलेक्शन</h2>
+  <p class="sub">कपड़े की उपलब्धता और कीमत WhatsApp पर पूछें।</p>
+  <div class="products">
+    <article class="product"><div class="visual">👔</div><div class="product-body"><h3>Men's Shirts</h3><p class="price">कीमत पूछें</p><button class="btn" onclick="order('Men’s Shirt')">ऑर्डर पूछें</button></div></article>
+    <article class="product"><div class="visual">👕</div><div class="product-body"><h3>T-Shirts</h3><p class="price">कीमत पूछें</p><button class="btn" onclick="order('T-Shirt')">ऑर्डर पूछें</button></div></article>
+    <article class="product"><div class="visual">👖</div><div class="product-body"><h3>Jeans</h3><p class="price">कीमत पूछें</p><button class="btn" onclick="order('Jeans')">ऑर्डर पूछें</button></div></article>
+    <article class="product"><div class="visual">🩳</div><div class="product-body"><h3>Pants</h3><p class="price">कीमत पूछें</p><button class="btn" onclick="order('Pants')">ऑर्डर पूछें</button></div></article>
+  </div>
+</section>
+<section class="about" id="about"><div class="wrap aboutbox">
+  <h2 class="section-title">हमारी दुकान</h2>
+  <p class="address">Safiya Garment<br>डगरवा थाना के जस्ट आगे<br>National Road Gym Center के नीचे</p>
+  <p>WhatsApp / फोन: <b style="color:var(--gold2)">7859010700</b></p>
+  <a class="btn" href="https://wa.me/917859010700?text=Namaste%20Safiya%20Garment%2C%20mujhe%20shop%20ki%20jankari%20chahiye." target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a>
+  <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Safiya+Garment+Dagarwa+Thana" target="_blank" rel="noopener">Google Maps में देखें</a>
+</div></section>
+</main>
+<footer>© <span id="year"></span> Safiya Garment. सभी अधिकार सुरक्षित।<br>ऑनलाइन ऑर्डर WhatsApp के माध्यम से।</footer>
+<a class="btn cartbar" href="https://wa.me/917859010700?text=Namaste%20Safiya%20Garment%2C%20mujhe%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp ऑर्डर</a>
+<script>
+function order(item){
+ const msg = "Namaste Safiya Garment, mujhe "+item+" chahiye. Kripya photo, size aur price batayein.";
+ window.open("https://wa.me/917859010700?text="+encodeURIComponent(msg),"_blank");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
